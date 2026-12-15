@@ -20,8 +20,8 @@ jobs:
         node-version: 20.9.0
 
     - name: Install dependencies
-      #run: npm install .github/content-validator
-      run: npm install node-fetch
+      working-directory: .github/content-validator
+      run: npm ci --ignore-scripts --no-audit --no-fund
 
     - name: Get the Drop schema json
       id: changed-files-specific

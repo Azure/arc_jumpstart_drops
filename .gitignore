@@ -6,6 +6,8 @@
 # Node.js dependencies
 node_modules/
 package-lock.json
+!/.github/content-validator/.npmrc
+!/.github/content-validator/package-lock.json
 
 # Project specific files
 /.github/content-validator/node_modules
