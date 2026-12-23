@@ -1,0 +1,26 @@
+{
+  "Title": "Jumpstart anim probe",
+  "Summary": "Security validation drop",
+  "Type": "sample_app",
+  "Authors": [
+    {
+      "Name": "Security Test",
+      "Link": "https://example.com"
+    }
+  ],
+  "ProgrammingLanguage": [
+    "Bash"
+  ],
+  "Products": [
+    "Azure Arc"
+  ],
+  "Source": "https://github.com/Azure/arc_jumpstart_drops/tree/main/sample_app/jumpstart_anim_probe",
+  "Difficulty": "Beginner",
+  "Topics": [
+    "Testing"
+  ],
+  "Description": "",
+  "Cover": "",
+  "CreatedDate": "2026-12-23T16:26:39.000Z",
+  "LastModified": "2026-12-23T16:26:39.000Z"
+}
